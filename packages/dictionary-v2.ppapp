@@ -1,0 +1,206 @@
+{
+  "id": "dictionary",
+  "version": 2,
+  "words": [
+    [
+      "access point",
+      "A device that provides a wireless connection to a network."
+    ],
+    [
+      "adapter",
+      "A component that connects devices with different interfaces."
+    ],
+    [
+      "address",
+      "A value that identifies a location in memory or a network."
+    ],
+    [
+      "algorithm",
+      "A sequence of steps used to solve a problem."
+    ],
+    [
+      "API",
+      "A defined interface through which software communicates."
+    ],
+    [
+      "archive",
+      "A collection of records or files kept together."
+    ],
+    [
+      "argument",
+      "A value passed to a function or command."
+    ],
+    [
+      "bandwidth",
+      "The amount of data a connection can carry per unit of time."
+    ],
+    [
+      "binary",
+      "A number system using only zero and one."
+    ],
+    [
+      "bootloader",
+      "A program that starts the operating system."
+    ],
+    [
+      "buffer",
+      "Temporary storage for data moving between parts of a system."
+    ],
+    [
+      "byte",
+      "A group of eight bits."
+    ],
+    [
+      "cache",
+      "Temporary storage used to speed up repeated access."
+    ],
+    [
+      "checksum",
+      "A calculated value used to check whether data has changed."
+    ],
+    [
+      "client",
+      "A program or device that requests a service from another system."
+    ],
+    [
+      "codec",
+      "A method for encoding and decoding digital media."
+    ],
+    [
+      "compile",
+      "Translate source code into another form for execution."
+    ],
+    [
+      "controller",
+      "A component that directs how a device or process operates."
+    ],
+    [
+      "database",
+      "An organized collection of information."
+    ],
+    [
+      "debug",
+      "Identify and correct errors in software."
+    ],
+    [
+      "directory",
+      "A container used to organize files and other directories."
+    ],
+    [
+      "DNS",
+      "A system that translates domain names into network addresses."
+    ],
+    [
+      "driver",
+      "Software that allows an operating system to communicate with hardware."
+    ],
+    [
+      "encryption",
+      "Transform information so unauthorized readers cannot understand it."
+    ],
+    [
+      "filesystem",
+      "The structure used to organize and store files."
+    ],
+    [
+      "firmware",
+      "Software that controls the operation of a device."
+    ],
+    [
+      "frame",
+      "One image in a sequence or one unit of transmitted data."
+    ],
+    [
+      "GPIO",
+      "General-purpose input and output pins on an electronic device."
+    ],
+    [
+      "hardware",
+      "The physical components of a computer or device."
+    ],
+    [
+      "interface",
+      "A point of interaction between systems or people."
+    ],
+    [
+      "kernel",
+      "The central part of an operating system that manages system resources."
+    ],
+    [
+      "latency",
+      "The delay between a request and its response."
+    ],
+    [
+      "loop",
+      "A section of code that repeats while a condition is met."
+    ],
+    [
+      "memory",
+      "Storage used by a computer to hold data and instructions."
+    ],
+    [
+      "metadata",
+      "Information that describes other data."
+    ],
+    [
+      "module",
+      "A reusable component of a larger software or hardware system."
+    ],
+    [
+      "network",
+      "A group of connected devices that exchange information."
+    ],
+    [
+      "packet",
+      "A unit of data sent over a network."
+    ],
+    [
+      "pixel",
+      "A smallest addressable picture element on a display."
+    ],
+    [
+      "process",
+      "A running instance of a program."
+    ],
+    [
+      "protocol",
+      "A defined set of rules for exchanging information."
+    ],
+    [
+      "RAM",
+      "Working memory that temporarily holds data for active programs."
+    ],
+    [
+      "resolution",
+      "The amount of detail a display or image can represent."
+    ],
+    [
+      "router",
+      "A device that forwards network traffic between networks."
+    ],
+    [
+      "sandbox",
+      "An isolated environment that restricts what a program can access."
+    ],
+    [
+      "server",
+      "A program or device that provides services to other systems."
+    ],
+    [
+      "socket",
+      "An endpoint used by programs to exchange data."
+    ],
+    [
+      "software",
+      "Programs and instructions used by a computer."
+    ],
+    [
+      "terminal",
+      "An interface for entering commands and reading their output."
+    ],
+    [
+      "variable",
+      "A named place for storing a value in a program."
+    ]
+  ]
+}
