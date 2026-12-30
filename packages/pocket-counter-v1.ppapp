@@ -1,0 +1,8 @@
+{
+  "id": "pocket-counter",
+  "version": 1,
+  "kind": "runtime1",
+  "name": "Pocket Counter",
+  "description": "Count anything with saved progress.",
+  "script": "def app(state,event):\n    n = get(state,\"n\",0)\n    if get(event,\"type\",\"\") == \"button\":\n        if get(event,\"id\",\"\") == \"add\":\n            n = n + 1\n        elif get(event,\"id\",\"\") == \"subtract\":\n            n = n - 1\n        elif get(event,\"id\",\"\") == \"reset\":\n            n = 0\n    return {\"title\":\"Pocket Counter\",\"text\":[\"Count: \"+str(n),\"Tap a button to change the count.\"],\"buttons\":[{\"id\":\"add\",\"label\":\"+1\"},{\"id\":\"subtract\",\"label\":\"-1\"},{\"id\":\"reset\",\"label\":\"Reset\"}],\"state\":{\"n\":n}}\n"
+}

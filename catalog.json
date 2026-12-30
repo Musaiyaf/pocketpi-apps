@@ -60,6 +60,40 @@
         "size": 16245,
         "sha256": "7949a5490de0a0032c194dcc54f14d2e15cd8877b99f0367de2a80e4efbd992c"
       }
+    },
+    {
+      "id": "pocket-counter",
+      "version": 1,
+      "description": "Count anything with saved progress.",
+      "package": {
+        "path": "packages/pocket-counter-v1.ppapp",
+        "size": 740,
+        "sha256": "2e402778cf11aa8e0e96e79148d8d6664e34aba8dc56101fb0e745b92ddb8fe4"
+      },
+      "runtime": 1,
+      "name": "Pocket Counter",
+      "screenshot": {
+        "path": "screenshots/pocket-counter.png",
+        "size": 6460,
+        "sha256": "a400b74a26767b05b3b0bd0a969a2d1a4300eb3e23c2c443ba49030da03f25cd"
+      }
+    },
+    {
+      "id": "quick-quiz",
+      "version": 1,
+      "description": "Practice five short mathematics questions.",
+      "package": {
+        "path": "packages/quick-quiz-v1.ppapp",
+        "size": 1339,
+        "sha256": "ac32935621fae63db7c209510ba56ee73cb5b10e70ee9eb3fbe0810b300fbdf4"
+      },
+      "runtime": 1,
+      "name": "Quick Quiz",
+      "screenshot": {
+        "path": "screenshots/quick-quiz.png",
+        "size": 6754,
+        "sha256": "cb7da29e46bfd4c8e2d7cd4bce63ba24ef5eca658f73bfb7c2dfca137a81267d"
+      }
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "id": "quick-quiz",
+  "version": 1,
+  "kind": "runtime1",
+  "name": "Quick Quiz",
+  "description": "Practice five short mathematics questions.",
+  "script": "def app(state,event):\n    questions = [[\"7 x 8 = ?\",\"56\",\"54\",\"a\"],[\"81 / 9 = ?\",\"8\",\"9\",\"b\"],[\"12 + 19 = ?\",\"31\",\"29\",\"a\"],[\"6 squared = ?\",\"12\",\"36\",\"b\"],[\"Half of 150 = ?\",\"75\",\"50\",\"a\"]]\n    pos = get(state,\"pos\",0)\n    score = get(state,\"score\",0)\n    if get(event,\"type\",\"\") == \"button\":\n        choice = get(event,\"id\",\"\")\n        if choice == \"reset\":\n            pos = 0\n            score = 0\n        elif pos < len(questions):\n            if choice == questions[pos][3]:\n                score = score + 1\n            pos = pos + 1\n    if pos >= len(questions):\n        return {\"title\":\"Quick Quiz\",\"text\":[\"Quiz complete!\",\"Score: \"+str(score)+\" / \"+str(len(questions))],\"buttons\":[{\"id\":\"reset\",\"label\":\"Play again\"}],\"state\":{\"pos\":pos,\"score\":score}}\n    q = questions[pos]\n    return {\"title\":\"Quick Quiz\",\"text\":[\"Question \"+str(pos+1)+\" / \"+str(len(questions)),q[0],\"Score: \"+str(score)],\"buttons\":[{\"id\":\"a\",\"label\":q[1]},{\"id\":\"b\",\"label\":q[2]},{\"id\":\"reset\",\"label\":\"Restart\"}],\"state\":{\"pos\":pos,\"score\":score}}\n"
+}
