@@ -3,7 +3,7 @@
 import hashlib,json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
-DESC={'converter':'Length, mass, temperature, time and speed','dictionary':'Offline computing glossary','tasks':'Create, complete and organize local tasks'}
+DESC={'converter':'Length, mass, temperature, time and speed','dictionary':'Offline computing glossary','tasks':'Create, complete and organize local tasks','reader':'Read PDF and plain text documents offline'}
 def metadata(path):
  raw=path.read_bytes()
  return {'path':path.relative_to(ROOT).as_posix(),'size':len(raw),'sha256':hashlib.sha256(raw).hexdigest()}

@@ -45,6 +45,21 @@
         "size": 7665,
         "sha256": "2841d84db877936744acae8b6dca5fd76d79a56ae866e3a8805ec2db8f818428"
       }
+    },
+    {
+      "id": "reader",
+      "version": 1,
+      "description": "Read PDF and plain text documents offline",
+      "package": {
+        "path": "packages/reader-v1.ppapp",
+        "size": 37,
+        "sha256": "5607eab00112e2938d48dc936a6238792393662edb5668a9a3bf18b40bd0c309"
+      },
+      "screenshot": {
+        "path": "screenshots/reader.png",
+        "size": 16245,
+        "sha256": "7949a5490de0a0032c194dcc54f14d2e15cd8877b99f0367de2a80e4efbd992c"
+      }
     }
   ]
 }
