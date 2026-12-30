@@ -1,0 +1,50 @@
+{
+  "format": "PocketPi catalog 1",
+  "apps": [
+    {
+      "id": "converter",
+      "version": 1,
+      "description": "Length, mass, temperature, time and speed",
+      "package": {
+        "path": "packages/converter-v1.ppapp",
+        "size": 1761,
+        "sha256": "f25c370eda16b63d6d09b2ffbb77e77ebf0e0e2ce823426e9005ebb2fd2c9206"
+      },
+      "screenshot": {
+        "path": "screenshots/converter.png",
+        "size": 8579,
+        "sha256": "43fdfcad460a9cc8d644aea06578c8a082d83eb6f7e5b1984f81966c64cfac9d"
+      }
+    },
+    {
+      "id": "dictionary",
+      "version": 2,
+      "description": "Offline computing glossary",
+      "package": {
+        "path": "packages/dictionary-v2.ppapp",
+        "size": 4617,
+        "sha256": "5e71e2482d5859f6d8d3d9fb6a5aad60b9f379578982f2c1b54f05255536fcf5"
+      },
+      "screenshot": {
+        "path": "screenshots/dictionary.png",
+        "size": 8773,
+        "sha256": "156c9297fa3b4e6fd6dd64f3be0abed5680dc87f226e7125e0cde237ee2d55e4"
+      }
+    },
+    {
+      "id": "tasks",
+      "version": 1,
+      "description": "Create, complete and organize local tasks",
+      "package": {
+        "path": "packages/tasks-v1.ppapp",
+        "size": 36,
+        "sha256": "9ac40c23c307066dc4fb1a0b8152cb92d4ca965a79244a25a2e86f01bf0be5f2"
+      },
+      "screenshot": {
+        "path": "screenshots/tasks.png",
+        "size": 7665,
+        "sha256": "2841d84db877936744acae8b6dca5fd76d79a56ae866e3a8805ec2db8f818428"
+      }
+    }
+  ]
+}
